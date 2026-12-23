@@ -109,6 +109,20 @@ For machine learning evaluation, labelled data should contain a `Brain Fog Level
 - Machine learning model comparison.
 - Storage of student records in PostgreSQL.
 
+## 9. Project Screenshots
+
+###  Dashboard
+![ Dashboard](images/dashboard.png)
+
+### Academic Performance Analysis1
+![Academic Performance Analysis1](images/academic-analysis1.png)
+
+### Academic Performance Analysis
+![Academic Performance Analysis](images/academic-analysis.png)
+
+### Machine Learning Model Comparison
+![Model Comparison](images/model-comparison.png)
+
 ## 9. Machine Learning and Analysis
 
 The project uses machine learning techniques to analyze student survey data and estimate brain fog levels.
