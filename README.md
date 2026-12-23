@@ -123,7 +123,7 @@ For machine learning evaluation, labelled data should contain a `Brain Fog Level
 ### Machine Learning Model Comparison
 ![Model Comparison](images/model-comparison.png)
 
-## 9. Machine Learning and Analysis
+## 10. Machine Learning and Analysis
 
 The project uses machine learning techniques to analyze student survey data and estimate brain fog levels.
 
@@ -137,7 +137,7 @@ The analysis focuses on identifying patterns in student lifestyle and academic d
 
 Model accuracy is displayed only when there are at least 30 labelled records covering at least two brain fog levels. The Kaggle dataset is excluded from model accuracy evaluation because it does not contain verified brain fog labels.
 
-## 10. Project Workflow
+## 11. Project Workflow
 
 1. Collect student data from the available dataset or Google Forms.
 2. Upload the CSV file through the dashboard.
@@ -147,7 +147,7 @@ Model accuracy is displayed only when there are at least 30 labelled records cov
 6. Display screening results, charts, and analytical insights.
 7. Compare model performance when sufficient labelled data is available.
 
-## 11. Installation and Execution
+## 12. Installation and Execution
 
 ### Prerequisites
 
@@ -188,7 +188,7 @@ npm.cmd run dev
 
 Open the Vite URL displayed in the terminal to access the dashboard.
 
-## 12. API Endpoints
+## 13. API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -198,7 +198,7 @@ Open the Vite URL displayed in the terminal to access the dashboard.
 | POST | `/api/students/seed-kaggle` | Loads the Kaggle dataset |
 | DELETE | `/api/students` | Deletes student records |
 
-## 13. Project Outcomes
+## 14. Project Outcomes
 
 - Developed a web-based platform for student brain fog screening and academic performance analysis.
 - Integrated frontend, backend, and database components.
@@ -207,14 +207,14 @@ Open the Vite URL displayed in the terminal to access the dashboard.
 - Applied machine learning techniques to estimate brain fog levels using labelled survey data.
 - Provided insights into student lifestyle factors and academic performance patterns.
 
-## 14. Limitations
+## 15. Limitations
 
 - Brain fog screening results are estimates and are not medical diagnoses.
 - Model evaluation depends on the availability and quality of labelled survey data.
 - The Kaggle dataset does not provide verified brain fog labels.
 - Results may vary depending on the size and quality of the uploaded dataset.
 
-## 15. Future Enhancements
+## 16. Future Enhancements
 
 - Improve prediction performance with larger labelled datasets.
 - Include additional student lifestyle and learning-related factors.
@@ -222,7 +222,7 @@ Open the Vite URL displayed in the terminal to access the dashboard.
 - Expand academic performance analysis.
 - Improve the screening and reporting capabilities.
 
-## 16. Academic Documentation
+## 17. Academic Documentation
 
 The project presentation and report are available in the repository:
 
@@ -230,6 +230,6 @@ The project presentation and report are available in the repository:
 - `Major Project_Report_B3.pdf`
 - `Project _SDG.pdf`
 
-## 17. Conclusion
+## 18. Conclusion
 
 The Brain Fog Detection and Academic Performance Analyzer provides a platform for analyzing student survey data, estimating possible brain fog levels, and studying their relationship with academic performance. By integrating machine learning, data analytics, and an interactive dashboard, the project aims to support better awareness of student learning and lifestyle patterns.
